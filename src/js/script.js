@@ -204,6 +204,9 @@
 		if (typeof raw.description === "string" && raw.description.trim()) {
 			entry.description = raw.description.trim();
 		}
+		if (typeof raw.display === "boolean") {
+			entry.display = raw.display;
+		}
 		if (typeof raw.color === "string" && /^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/.test(raw.color.trim())) {
 			entry.color = expandHex(raw.color);
 		}
@@ -233,6 +236,11 @@
 
 	function getRepoConfig(name) {
 		return Object.prototype.hasOwnProperty.call(state.repoConfig, name) ? state.repoConfig[name] : null;
+	}
+
+	function isRepoDisplayed(name) {
+		const config = getRepoConfig(name);
+		return !config || config.display !== false;
 	}
 
 	function getRepoCoverColor(name) {
@@ -392,7 +400,9 @@
 
 	function getCodeSnippets() {
 		const user = state.user;
-		const repos = state.repos;
+		const repos = state.repos.filter(function (repo) {
+			return isRepoDisplayed(repo.name);
+		});
 		const locationText = (user && user.location) || DEFAULT_LOCATION;
 		const memberSince = getYear(user && user.created_at, "2020");
 		const liveDemos = repos.filter(function (r) {
@@ -666,10 +676,13 @@
 			errorEl.hidden = true;
 		}
 
-		loadingEl.hidden = !(state.loading && state.repos.length === 0);
+		const visibleRepos = state.repos.filter(function (repo) {
+			return isRepoDisplayed(repo.name);
+		});
+		loadingEl.hidden = !(state.loading && visibleRepos.length === 0);
 
 		const q = state.query.trim().toLowerCase();
-		const matched = state.repos.filter(function (repo) {
+		const matched = visibleRepos.filter(function (repo) {
 			if (!q) {
 				return true;
 			}

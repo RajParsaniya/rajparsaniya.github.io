@@ -1,4 +1,7 @@
 window.REPO_CONFIG = {
+	"rajparsaniya.github.io": {
+		display: false,
+	},
 	"scientific-calculator": {
 		title: "Scientific Calculator",
 		color: "#4299e1",
@@ -12,7 +15,7 @@ window.REPO_CONFIG = {
 		color: "#48BB78",
 	},
 	"dots-and-boxes": {
-		title: "Dots and Boxes",
+		title: "Dots & Boxes",
 		color: "#9F7AEA",
 	},
 	kachufool: {
