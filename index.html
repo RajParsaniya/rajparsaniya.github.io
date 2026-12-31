@@ -23,20 +23,8 @@
 		/>
 		<link rel="stylesheet" href="src/css/style.css" />
 		<link id="site-favicon" rel="icon" href="src/assets/icon.svg" type="image/svg+xml" />
-		<script>
-			(function () {
-				try {
-					if (localStorage.getItem("raj_portfolio_theme") === "light") {
-						document.documentElement.classList.remove("dark");
-						const favicon = document.getElementById("site-favicon");
-						if (favicon) {
-							favicon.setAttribute("href", "src/assets/icon-light.svg");
-						}
-					}
-				} catch (e) {}
-			})();
-		</script>
-		<script src="src/data/config.js" defer></script>
+		<script src="src/js/theme.js"></script>
+		<script src="src/js/config.js" defer></script>
 		<script src="src/js/script.js" defer></script>
 	</head>
 	<body>
