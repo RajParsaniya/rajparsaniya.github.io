@@ -21,11 +21,10 @@ This responsive personal portfolio presents Raj Parsaniya's GitHub profile and p
 - CSS3
 - Vanilla JavaScript
 - GitHub REST API
-- Fetch API
 - Web Storage API
 - Google Fonts
 
-## Folder / Project Structure
+## Project Structure
 
 ```text
 .
@@ -46,17 +45,17 @@ This responsive personal portfolio presents Raj Parsaniya's GitHub profile and p
 └── index.html
 ```
 
-## Local Installation and Setup
+## Local Installation
 
-From the repository root, start a static HTTP server:
+This is a static website with no package dependencies or build step. Open `index.html` in a web browser from the repository root.
 
-```bash
-python3 -m http.server 8000
-```
+## Available Scripts
+
+No package scripts, build scripts, test scripts, lint scripts, or GitHub Actions workflows are configured. Use the tic-tac-toe game directly through `index.html`.
 
 ## Deployment
 
-The repository is configured for GitHub Pages legacy branch deployment from the `main` branch and repository root. The GitHub Pages build source is `/`, and no custom domain or build workflow is configured.
+The project is deployed with GitHub Pages. The Pages source is the `main` branch and the `/` repository root.
 
 ## Production URL
 
