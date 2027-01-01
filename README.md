@@ -40,9 +40,9 @@ This responsive personal portfolio presents Raj Parsaniya's GitHub profile and p
 │       └── theme.js
 ├── .gitignore
 ├── .prettierrc
+├── index.html
 ├── LICENSE
-├── README.md
-└── index.html
+└── README.md
 ```
 
 ## Local Installation
