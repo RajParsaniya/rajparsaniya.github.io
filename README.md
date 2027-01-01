@@ -25,7 +25,7 @@ This responsive personal portfolio presents Raj Parsaniya's GitHub profile and p
 - Web Storage API
 - Google Fonts
 
-## Project Structure
+## Folder / Project Structure
 
 ```text
 .
