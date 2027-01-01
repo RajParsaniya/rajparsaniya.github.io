@@ -29,21 +29,21 @@ This responsive personal portfolio presents Raj Parsaniya's GitHub profile and p
 
 ```text
 .
+├── src
+│   ├── assets
+│   │   ├── icon-light.svg
+│   │   └── icon.svg
+│   ├── css
+│   │   └── style.css
+│   └── js
+│       ├── config.js
+│       ├── script.js
+│       └── theme.js
 ├── .gitignore
 ├── .prettierrc
 ├── LICENSE
 ├── README.md
-├── index.html
-└── src
-    ├── assets
-    │   ├── icon-light.svg
-    │   └── icon.svg
-    ├── css
-    │   └── style.css
-    └── js
-        ├── config.js
-        ├── script.js
-        └── theme.js
+└── index.html
 ```
 
 ## Local Installation and Setup
