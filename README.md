@@ -49,10 +49,6 @@ This responsive personal portfolio presents Raj Parsaniya's GitHub profile and p
 
 This is a static website with no package dependencies or build step. Open `index.html` in a web browser from the repository root.
 
-## Available Scripts
-
-No package scripts, build scripts, test scripts, lint scripts, or GitHub Actions workflows are configured. Use the tic-tac-toe game directly through `index.html`.
-
 ## Deployment
 
 The project is deployed with GitHub Pages. The Pages source is the `main` branch and the `/` repository root.
