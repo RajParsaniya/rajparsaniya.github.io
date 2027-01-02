@@ -1456,19 +1456,6 @@
 		});
 
 		window.addEventListener("keydown", function (event) {
-			if (typeof event.key !== "string") {
-				return;
-			}
-			if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
-				event.preventDefault();
-				if (state.paletteOpen) {
-					closePalette(true);
-				} else {
-					openPalette();
-				}
-				return;
-			}
-
 			if (state.paletteOpen) {
 				const filtered = getFilteredPaletteActions();
 				if (event.key === "Escape") {
